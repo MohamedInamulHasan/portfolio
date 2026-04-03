@@ -1,0 +1,268 @@
+.testimonials-section {
+  padding: 8rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.testimonials-header {
+  margin-bottom: 4rem;
+}
+
+.testimonials-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-top: 1.5rem;
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0; /* Tightest possible gap */
+}
+
+.concentrate-line {
+  display: block;
+  letter-spacing: -1px; /* Slightly more relaxed than before */
+  font-size: 3.5rem;
+  font-weight: 700;
+}
+
+.designed-counter {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 600;
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+
+
+.testimonials-slider-container {
+  max-width: 900px;
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimonial-avatar-container {
+  position: relative;
+  width: 240px;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  background: transparent !important;
+}
+
+.profile-white-bg {
+  display: none !important;
+}
+
+.client-image-wrapper {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  z-index: 3;
+}
+
+.corner-frame-wrapper {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  animation: bracket-pulse 4s ease-in-out infinite;
+}
+
+.corner-bracket {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ef4444; /* your theme's red */
+  opacity: 0.6;
+}
+
+.top-left {
+  top: 0;
+  left: 0;
+  border-right: none;
+  border-bottom: none;
+}
+
+.top-right {
+  top: 0;
+  right: 0;
+  border-left: none;
+  border-bottom: none;
+}
+
+.bottom-left {
+  bottom: 0;
+  left: 0;
+  border-right: none;
+  border-top: none;
+}
+
+.bottom-right {
+  bottom: 0;
+  right: 0;
+  border-left: none;
+  border-top: none;
+}
+
+@keyframes bracket-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+}
+
+.client-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.testimonial-quote {
+  font-size: 1.4rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.testimonial-quote::before {
+  content: '“';
+  position: absolute;
+  top: -1.5rem;
+  left: -1rem;
+  font-size: 4rem;
+  color: #ef4444;
+  opacity: 0.1;
+  font-family: serif;
+}
+
+/* Slider Navigation */
+.slider-nav {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  position: absolute;
+  top: 60%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.nav-btn {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  cursor: pointer;
+  pointer-events: auto;
+  transition: all 0.3s ease;
+}
+
+.nav-btn.prev {
+  opacity: 0.6;
+}
+
+.nav-btn.prev:hover {
+  opacity: 1;
+  transform: translateX(-5px);
+}
+
+/* Bottom right custom arrow with circular progress */
+.nav-btn-right-wrapper {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+  margin-right: -20px;
+}
+
+.nav-btn.next {
+  z-index: 2;
+}
+
+.nav-progress-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.progress-bg {
+  fill: none;
+  stroke: var(--border-color);
+  stroke-width: 2;
+}
+
+.progress-fill {
+  fill: none;
+  stroke: #ef4444; /* red as seen in screenshot */
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+@media (max-width: 768px) {
+  .testimonials-title {
+    font-size: 2.5rem;
+  }
+  
+  .testimonial-quote {
+    font-size: 1.2rem;
+  }
+
+  .client-image-wrapper {
+    width: 100px;
+    height: 100px;
+  }
+
+  .corner-frame-wrapper {
+    width: 140px;
+    height: 140px;
+  }
+
+  .slider-nav {
+    position: static;
+    margin-top: 3rem;
+    pointer-events: auto;
+    justify-content: center;
+    gap: 2rem;
+  }
+}

@@ -1,0 +1,107 @@
+.education-section {
+  padding-top: 5rem;
+  padding-bottom: 8rem;
+  background-color: var(--bg-primary);
+}
+
+.education-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 5rem;
+  text-align: center;
+}
+
+.education-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 1rem;
+}
+
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  perspective: 1000px;
+}
+
+.education-item {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 2rem;
+  padding: 2.5rem;
+  background: var(--card-bg);
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 25px rgba(0,0,0,0.03);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  transform-style: preserve-3d;
+}
+
+.education-item:hover {
+  border-color: var(--accent-purple);
+  box-shadow: 0 12px 40px rgba(124, 58, 237, 0.12);
+}
+
+.education-item:last-child {
+  border-bottom: none;
+}
+
+.edu-year {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  letter-spacing: 0.5px;
+  transform: translateZ(20px);
+}
+
+.edu-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.edu-degree {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.2rem;
+}
+
+.edu-institution {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #7c3aed; /* accent purple */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.edu-desc {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 100%;
+  transform: translateZ(10px);
+}
+
+/* Hover effects */
+.edu-degree {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.2rem;
+  transform: translateZ(30px);
+  transition: color 0.3s ease;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .education-item {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+}

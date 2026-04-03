@@ -1,0 +1,33 @@
+.word-box-container {
+  display: inline;
+  line-height: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+.word-item {
+  display: inline-block;
+  cursor: pointer;
+  padding: 0 0.15rem; /* tiny bit of space on either side for the box */
+  margin: 0 -0.15rem;
+  border-radius: 2px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.word-item:hover {
+  background-color: #111; /* Sharp dark box */
+  color: #fff !important; /* Invert text color */
+}
+
+/* For dark sections specifically */
+.inverted .word-item:hover {
+  background-color: #fff;
+  color: #111 !important;
+}
+
+/* Transition speed for box expansion */
+.word-item:active {
+  transform: scale(0.98);
+}

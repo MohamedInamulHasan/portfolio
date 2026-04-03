@@ -1,0 +1,92 @@
+.services-section {
+  padding-top: 6rem;
+  padding-bottom: 8rem;
+  background-color: var(--bg-secondary); /* Very subtle light purple-grey from the screenshot */
+}
+
+.services-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.services-title {
+  font-size: 3.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Staggering the columns up and down */
+.offset-up {
+  margin-top: -3rem;
+}
+
+.offset-down {
+  margin-top: 3rem;
+}
+
+.service-image-wrapper {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.service-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-image {
+  transform: scale(1.05);
+}
+
+.service-card-title {
+  margin-top: 1.5rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+  .offset-up, .offset-down {
+    margin-top: 0;
+  }
+  /* Re-apply stagger for 2 columns */
+  .service-card:nth-child(even) {
+    margin-top: 3rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+  .service-card:nth-child(even) {
+    margin-top: 0;
+  }
+}

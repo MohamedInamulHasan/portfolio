@@ -1,0 +1,120 @@
+.about-section {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  border-top: 1px solid var(--border-color); /* very subtle separator */
+}
+
+.about-pill {
+  margin-bottom: 3rem;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.about-col h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.about-col p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.8;
+  padding-right: 1rem;
+}
+
+/* Badge column */
+.badge-col {
+  display: flex;
+  justify-content: flex-end;
+  position: relative;
+}
+
+.rotating-badge-wrapper {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 
+  Since we couldn't generate the abstract image, 
+  we use a complex CSS mesh-like glossy background hack.
+*/
+.abstract-bg-circle {
+  position: absolute;
+  top: 10px; /* Aligned exactly horizontally with the inner circle */
+  left: -15%;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #e879f9, #c084fc, #93c5fd);
+  box-shadow: inset -20px -20px 40px rgba(0,0,0,0.2), 
+              inset 20px 20px 40px rgba(255,255,255,0.4);
+  /* A subtle movement to pretend it's 3D */
+  animation: float-3d 6s ease-in-out infinite alternate;
+  z-index: 1;
+}
+
+@keyframes float-3d {
+  0% { transform: scale(1) translateY(0); }
+  100% { transform: scale(1.05) translateY(-5px); }
+}
+
+.rotating-purple-container {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: #5b21b6; /* Deep purple */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  box-shadow: 0 10px 30px rgba(91, 33, 182, 0.4);
+}
+
+.rotating-purple-circle {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.rotating-text-svg {
+  width: 100%;
+  height: 100%;
+  transform-origin: center;
+}
+
+.center-arrow {
+  position: absolute;
+  z-index: 3;
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .badge-col {
+    grid-column: 1 / -1;
+    justify-content: center;
+    margin-top: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}

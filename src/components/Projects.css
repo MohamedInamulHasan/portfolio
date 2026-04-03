@@ -1,0 +1,93 @@
+.projects-section {
+  padding-top: 3rem;
+  padding-bottom: 8rem;
+}
+
+.projects-masonry {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem 4rem;
+}
+
+/* Alternating tall offset - odd cards sit higher */
+.project-card:nth-child(odd) {
+  margin-top: 0;
+}
+.project-card:nth-child(even) {
+  margin-top: 5rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  cursor: pointer;
+}
+
+.project-image-wrapper {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #111;
+}
+
+.project-image-wrapper img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+.project-card.tall .project-image-wrapper img {
+  height: 480px;
+}
+
+/* Info below image */
+.project-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.project-tags {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.project-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  padding: 5px 14px;
+  border-radius: 100px;
+  border: 1.5px solid var(--border-color);
+  color: var(--text-secondary);
+  background: transparent;
+  text-transform: uppercase;
+  transition: border-color 0.3s, color 0.3s;
+}
+
+.project-card:hover .project-tag {
+  border-color: #7c3aed;
+  color: #7c3aed;
+}
+
+.project-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .projects-masonry {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .project-card:nth-child(even) {
+    margin-top: 0;
+  }
+}
