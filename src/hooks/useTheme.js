@@ -6,8 +6,7 @@ export const useTheme = () => {
         const savedTheme = localStorage.getItem('portfolio-theme');
         if (savedTheme) return savedTheme;
         
-        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-        return prefersDark ? 'dark' : 'light';
+        return 'light'; // Forced to light by default
     });
 
     useEffect(() => {

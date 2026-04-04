@@ -1,0 +1,389 @@
+.reels-section {
+    padding: 2rem 0 10rem 0; /* Reduced top padding */
+    background: var(--bg-primary); /* Use dynamic variable for White Screen */
+    overflow: hidden;
+    position: relative;
+    transition: background 0.4s ease;
+}
+
+.reels-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.reels-header {
+    text-align: center;
+    margin-bottom: 5rem;
+}
+
+.reels-subtitle {
+    color: var(--accent-purple);
+    font-size: 1.25rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.reels-title {
+    font-size: 8rem;
+    font-weight: 900;
+    margin: 1rem 0;
+    color: var(--text-primary);
+    line-height: 1;
+}
+
+.title-count {
+    font-size: 2rem;
+    color: var(--text-secondary);
+    vertical-align: top;
+    margin-left: 0.5rem;
+}
+
+/* 3D Stack */
+.reels-stack-wrapper {
+    width: 100%;
+    position: relative;
+    perspective: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.reels-stack {
+    height: 700px;
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reel-card {
+    position: absolute;
+    width: 320px;
+    aspect-ratio: 9/16;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 40px 80px rgba(0,0,0,0.15); /* Softer shadow for Light mode */
+    background: #000;
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reel-active {
+    z-index: 100;
+    border: 1px solid var(--border-color);
+}
+
+.reel-prev1, .reel-next1 {
+    z-index: 50;
+    opacity: 0.6;
+    cursor: pointer;
+    pointer-events: none;
+}
+
+.reel-prev2, .reel-next2 {
+    z-index: 25;
+    opacity: 0.3;
+    pointer-events: none;
+}
+
+/* Position mapping for 5 screens */
+.reel-prev1 { transform: translateX(-350px) scale(0.8) rotateY(30deg); }
+.reel-next1 { transform: translateX(350px) scale(0.8) rotateY(-30deg); }
+.reel-prev2 { transform: translateX(-550px) scale(0.6) rotateY(45deg); }
+.reel-next2 { transform: translateX(550px) scale(0.6) rotateY(-45deg); }
+
+
+.reel-video-frame {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden; /* Mask the Vimeo controls */
+}
+
+.vimeo-player-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Active Reel Framing */
+.main-frame iframe {
+    position: absolute;
+    top: 50% !important;
+    left: 50% !important;
+    width: 101% !important;
+    height: 109% !important; /* Slight extra height hides Vimeo bar at bottom */
+    transform: translate(-50%, -50%) !important;
+    pointer-events: none;
+    border: none;
+    background: black;
+}
+
+/* Pulsing effect for Muted state to guide the user */
+.reel-control-btn.pulse {
+    animation: pulse-glow 2s infinite;
+}
+
+@keyframes pulse-glow {
+    0% { box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.4); }
+    70% { box-shadow: 0 0 0 15px rgba(139, 92, 246, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(139, 92, 246, 0); }
+}
+
+/* Side Reels (Static Iframes) */
+.reel-video-frame iframe {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 101%;
+    height: 105%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    border: none;
+}
+
+
+
+
+
+
+/* Cinema Portal Overlay */
+.cinema-portal {
+    position: absolute;
+    inset: 0;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(25px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    border-radius: 40px;
+}
+
+.cinema-portal:hover {
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(15px);
+}
+
+.portal-content {
+    text-align: center;
+    color: white;
+}
+
+.portal-icon-pulse {
+    background: var(--accent-purple);
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: portal-pulse 2s infinite;
+    box-shadow: 0 0 40px rgba(139, 92, 246, 0.6);
+}
+
+@keyframes portal-pulse {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.7); }
+    70% { transform: scale(1.05); box-shadow: 0 0 0 30px rgba(139, 92, 246, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(139, 92, 246, 0); }
+}
+
+.portal-content p {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    letter-spacing: -1px;
+}
+
+.portal-content span {
+    opacity: 0.7;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Cinematic Overlays */
+.reel-overlay {
+    position: absolute;
+    inset: 0;
+    padding: 2rem;
+    background: transparent;
+    pointer-events: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.reel-top-controls {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    display: flex;
+    gap: 0.8rem;
+    z-index: 50;
+}
+
+.reel-control-btn {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.reel-control-btn:hover {
+    background: var(--accent-purple);
+    border-color: var(--accent-purple);
+    transform: scale(1.1);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.4);
+}
+
+
+
+
+.reel-control-btn:hover {
+    background: var(--accent-purple);
+    border-color: var(--accent-purple);
+    transform: scale(1.1);
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+}
+
+
+
+.reel-category {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--accent-purple);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.reel-name {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.8rem;
+    color: white; /* Name label stays light for readability on video */
+    margin: 0.5rem 0 0 0;
+}
+
+/* Controls */
+.reels-controls {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+    z-index: 200;
+}
+
+.control-btn {
+    background: var(--pill-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    width: 65px; /* Slightly larger for side presence */
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08); /* Stronger shadow for side buttons */
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 200;
+}
+
+.prev-btn {
+    left: 2rem;
+}
+
+.next-btn {
+    right: 2rem;
+}
+
+.control-btn:hover {
+    background: var(--accent-purple);
+    color: white;
+    transform: translateY(-50%) scale(1.15);
+    box-shadow: 0 15px 40px rgba(139, 92, 246, 0.3);
+}
+
+@media (max-width: 1400px) {
+    .prev-btn { left: 1rem; }
+    .next-btn { right: 1rem; }
+}
+
+@media (max-width: 768px) {
+    .control-btn {
+        width: 50px;
+        height: 50px;
+    }
+    .prev-btn { left: 0.5rem; }
+    .next-btn { right: 0.5rem; }
+}
+
+.reels-indicator {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.dot.active {
+    width: 30px;
+    border-radius: 10px;
+    background: var(--accent-purple);
+}
+
+@media (max-width: 1200px) {
+    .reels-title {
+        font-size: 6rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .reels-title {
+        font-size: 4rem;
+    }
+    
+    .reel-card {
+        width: 280px;
+    }
+    
+    .reel-prev, .reel-next {
+        display: none; /* Only show active card on mobile */
+    }
+    
+    .reels-stack {
+        height: 550px;
+    }
+    
+    .reels-controls {
+        gap: 2rem;
+    }
+}

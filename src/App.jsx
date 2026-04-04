@@ -4,6 +4,7 @@ import About from './components/About';
 import Skills from './components/Skills';
 import Services from './components/Services';
 import RecentWork from './components/RecentWork';
+import Reels from './components/Reels';
 import Projects from './components/Projects';
 import Marquee from './components/Marquee';
 import Education from './components/Education';
@@ -21,6 +22,7 @@ function App() {
       <Skills />
       <Services />
       <RecentWork />
+      <Reels />
       <Projects />
       <Marquee />
       <Education />

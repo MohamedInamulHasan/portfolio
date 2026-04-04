@@ -4,7 +4,7 @@ import './RecentWork.css';
 
 const RecentWork = () => {
     return (
-        <section className="recent-work-section">
+        <section className="recent-work-section" id="work">
             <div className="container">
                 <div className="recent-work-header">
                     <motion.div 
@@ -16,7 +16,7 @@ const RecentWork = () => {
                         style={{ marginBottom: '2rem' }}
                     >
                         <div className="status-dot-wrapper" style={{ background: 'transparent' }}>
-                            <div className="status-dot" style={{ background: '#ef4444' }}></div>
+                            <div className="status-dot" style={{ background: '#10b981' }}></div>
                         </div>
                         <span>Featured Projects</span>
                     </motion.div>

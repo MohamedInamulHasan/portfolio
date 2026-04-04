@@ -1,12 +1,12 @@
 .recent-work-section {
   padding-top: 10rem;
-  padding-bottom: 2rem;
-  background-color: var(--bg-primary); /* Use deep primary background */
+  padding-bottom: 2rem; /* Reduced to bring Reels closer */
+  background-color: var(--bg-primary); 
   position: relative;
   overflow: hidden;
 }
 
-/* Subtle top gradient for smooth transition from previous section */
+/* Subtle top gradient */
 .recent-work-section::before {
   content: "";
   position: absolute;
@@ -35,7 +35,7 @@
 }
 
 .giant-text {
-  font-size: 14vw; /* Extremely large responsive text filling viewport width */
+  font-size: 14vw; 
   font-weight: 700;
   line-height: 0.9;
   color: var(--text-primary);
@@ -63,5 +63,10 @@
   .giant-text {
     font-size: 18vw;
     line-height: 1;
+  }
+  
+  .recent-work-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
   }
 }

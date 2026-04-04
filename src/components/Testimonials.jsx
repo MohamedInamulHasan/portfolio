@@ -72,7 +72,7 @@ const Testimonials = () => {
           transition={{ duration: 0.6 }}
         >
           <div className="status-dot-wrapper" style={{ background: 'transparent' }}>
-            <div className="status-dot" style={{ background: '#ef4444' }}></div>
+            <div className="status-dot" style={{ background: '#10b981' }}></div>
           </div>
           <span>My Testimonial</span>
         </motion.div>

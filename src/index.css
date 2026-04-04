@@ -74,6 +74,19 @@ body {
   .mobile-only {
     display: block !important;
   }
+  .availability-pill {
+    padding: 0.35rem 0.7rem !important;
+    font-size: 0.75rem !important;
+    gap: 0.4rem !important;
+  }
+  .status-dot-wrapper {
+    width: 14px !important;
+    height: 14px !important;
+  }
+  .status-dot {
+    width: 6px !important;
+    height: 6px !important;
+  }
 }
 
 /* Custom styles for typewriter cursor */

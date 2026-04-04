@@ -223,7 +223,7 @@
     flex-direction: column;
     align-items: center;
     padding-top: 5rem;
-    gap: 2rem;
+    gap: 0.5rem;
   }
 
   .hero-bg-circle {
@@ -236,31 +236,64 @@
   }
 
   .left-content {
-    order: 2; /* Names below character */
-    margin-top: 0;
+    order: 2; /* Move below character */
+    margin-top: -3.5rem; /* Pull up into the character shadow */
     align-items: center;
+    text-align: center;
+    padding: 0;
+    width: 100%;
+    z-index: 60;
   }
 
-  .availability-pill {
+  .hero-section .availability-pill {
     position: absolute;
     top: 2rem;
-    left: 50%;
-    transform: translateX(-50%);
-    margin-bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: fit-content;
+    white-space: nowrap;
+    font-size: 0.8rem;
+    padding: 0.4rem 0.8rem;
+    z-index: 100;
+  }
+
+  .hero-title-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: flex-start; /* Changed from center to prevent wobbling */
+    gap: 0.6rem;
+    padding: 0 1.5rem; /* Added padding for a centered look without the jumping */
+    margin-bottom: 0.5rem;
+  }
+
+  .hero-title-prefix {
+    font-size: 1.4rem;
+    text-align: left;
+    margin: 0;
+    padding-left: 0;
+    width: fit-content;
+    white-space: nowrap;
+    color: var(--text-secondary);
   }
 
   .hero-title {
-    font-size: 4.5rem;
-    white-space: normal;
-    justify-content: center;
+    font-size: 2.2rem;
+    text-align: left;
+    width: fit-content;
+    display: block;
+    margin: 0;
+    white-space: nowrap;
   }
 
   .hero-character-wrapper {
-    order: 1; /* Character first */
+    order: 1; /* Character first at top */
     position: relative;
     height: 50vh;
     width: 100%;
-    margin-top: 4rem;
+    margin-top: 2rem;
     left: 0;
     transform: none;
   }
@@ -276,30 +309,59 @@
   }
 
   .right-content {
-    order: 3; /* Bio/Stats at bottom */
-    margin-top: 0;
+    order: 3; /* Bio at bottom */
+    margin-top: 0.5rem; /* Reduced from 2rem */
     align-items: center;
-  }
-
-  .stats-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .stats-number {
-    font-size: 3.5rem;
+    padding: 0 2rem;
+    width: 100%;
   }
 
   .hero-description {
     max-width: 100%;
     text-align: center;
     margin-top: 1rem;
+    font-size: 1rem;
+    opacity: 0.7;
+  }
+
+  .stats-container {
+    position: absolute;
+    top: 48%; /* Moved up slightly from 55% */
+    right: 5%;
+    z-index: 40;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 0.5rem 0.8rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+  }
+
+  .stats-number {
+    font-size: 1.8rem; /* Reduced from 2.4rem */
+    margin-bottom: 0.1rem;
+  }
+
+  .stats-label {
+    font-size: 0.55rem; /* Reduced from 0.65rem */
+    letter-spacing: 0.5px;
+    text-align: center;
+    line-height: 1.1;
+  }
+
+  .hero-description {
+    max-width: 100%;
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 1rem;
+    opacity: 0.7;
   }
 }
 
 @media (max-width: 768px) {
-  .hero-title {
-    font-size: 3.5rem;
-  }
+  /* Inherits from 1200px mobile styles */
 }

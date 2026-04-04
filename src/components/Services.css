@@ -89,4 +89,7 @@
   .service-card:nth-child(even) {
     margin-top: 0;
   }
+  .services-title {
+    font-size: 2rem;
+  }
 }

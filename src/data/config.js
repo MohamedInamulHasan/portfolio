@@ -16,6 +16,9 @@ import marketingImg from '../assets/svc_business.png';
 import profileImg from '../assets/profile.png';
 import profile2Img from '../assets/profile2.png';
 import profile3Img from '../assets/profile3.png';
+import reactIconImg from '../assets/react.svg';
+import capcutIcon from '../assets/capcut.svg';
+import { SiCanva } from 'react-icons/si';
 
 // -- COMPONENT DATA --
 
@@ -65,9 +68,33 @@ export const projectsData = [
         id: 4,
         title: 'ILY Mart – Full App',
         tags: ['MOBILE APP', 'DEVELOPMENT'],
-        image: ilyStore, /* reused for now, you can add new images and change here */
+        image: ilyStore,
         tall: false,
     },
+];
+
+export const reelsData = [
+    {
+        id: 1,
+        title: 'Cyber City Life',
+        videoUrl: 'https://vimeo.com/1180027725?fl=ip&fe=ec',
+    },
+    {
+        id: 2,
+        title: 'Mountain Echoes',
+        videoUrl: 'https://vimeo.com/1180028701?fl=ip&fe=ec',
+    },
+    {
+        id: 3,
+        title: 'Urban Rhythm',
+        videoUrl: 'https://vimeo.com/1180028991?fl=ip&fe=ec',
+    },
+    {
+        id: 4,
+        title: 'Desert Mirage',
+        videoUrl: 'https://vimeo.com/1180030502?fl=ip&fe=ec',
+    },
+
 ];
 
 // Services Data for Services.jsx
@@ -127,13 +154,13 @@ export const educationData = [
 
 // Skills Data for Skills.jsx
 export const designSkills = [
-    { id: 1, textIcon: "Ps", name: "Photoshop", percentage: 89, color: "#31A8FF", bg: "#001d26" },
-    { id: 2, textIcon: "Xd", name: "Adobe XD", percentage: 85, color: "#FF61F6", bg: "#2e001f" },
-    { id: 3, icon: FaFigma, name: "Figma", percentage: 92, color: "#F24E1E" },
+    { id: 1, textIcon: "Ps", name: "Photoshop", percentage: 89, color: "#31A8FF", bg: "transparent" },
+    { id: 2, icon: SiCanva, name: "Canva", percentage: 90, color: "#00C4CC", bg: "transparent" },
+    { id: 4, img: capcutIcon, name: "CapCut", percentage: 88, color: "#ffffff", bg: "transparent" },
 ];
 
 export const developmentSkills = [
-    { id: 1, icon: FaWordpress, name: "WordPress", percentage: 89, color: "#21759B" },
-    { id: 2, icon: FaHtml5, name: "HTML5", percentage: 95, color: "#E34F26" },
-    { id: 3, icon: FaCss3Alt, name: "CSS3", percentage: 90, color: "#1572B6" },
+    { id: 2, icon: FaHtml5, name: "HTML", percentage: 95, color: "#E34F26", bg: "transparent" },
+    { id: 3, icon: FaCss3Alt, name: "CSS", percentage: 90, color: "#1572B6", bg: "transparent" },
+    { id: 4, img: reactIconImg, name: "React", percentage: 95, color: "#61DAFB", bg: "transparent" },
 ];
