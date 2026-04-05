@@ -116,5 +116,13 @@
 @media (max-width: 768px) {
   .about-grid {
     grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .about-pill {
+    margin-bottom: 2rem;
+  }
+  .about-col h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
   }
 }

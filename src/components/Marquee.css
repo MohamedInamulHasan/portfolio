@@ -43,11 +43,11 @@
 .marquee-inner {
   display: flex;
   white-space: nowrap;
-  animation: scroll-left 25s linear infinite;
+  animation: scroll-left 10s linear infinite;
 }
 
 .marquee-track.reverse .marquee-inner {
-  animation: scroll-right 28s linear infinite;
+  animation: scroll-right 10s linear infinite;
 }
 
 .marquee-item {
@@ -81,8 +81,8 @@
 /* Responsiveness */
 @media (max-width: 768px) {
   .marquee-section {
-    padding: 3rem 0;
-    min-height: 200px;
+    padding: 2rem 0;
+    min-height: 150px;
   }
   
   .marquee-item {

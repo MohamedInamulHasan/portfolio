@@ -7,8 +7,8 @@ const items = [
     'Research', '*', 'Mobile & Web App', '*', 'UI/UX Design', '*', 'Project Research', '*', 'Interaction Design', '*',
 ];
 
-const MarqueeTrack = () => (
-    <div className="marquee-overflow">
+const MarqueeTrack = ({ reverse }) => (
+    <div className={`marquee-track ${reverse ? 'reverse' : ''}`}>
         <div className="marquee-inner">
             {items.map((item, i) => (
                 <span key={i} className={item === '*' ? 'marquee-star' : 'marquee-item'}>
@@ -25,7 +25,7 @@ const Marquee = () => (
             <MarqueeTrack />
         </div>
         <div className="marquee-band band-bottom">
-            <MarqueeTrack />
+            <MarqueeTrack reverse={true} />
         </div>
     </div>
 );

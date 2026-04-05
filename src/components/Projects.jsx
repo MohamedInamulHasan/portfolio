@@ -10,7 +10,7 @@ const Projects = () => {
                 {projectsData.map((project, i) => (
                     <motion.div
                         key={project.id}
-                        className={`project-card ${project.tall ? 'tall' : ''}`}
+                        className="project-card"
                         initial={{ opacity: 0, scale: 1.4 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         viewport={{ once: true, margin: '-50px' }}
@@ -22,6 +22,9 @@ const Projects = () => {
                                 alt={project.title}
                                 className="project-image"
                             />
+                            <div className="card-preview-overlay">
+                                <span>PREVIEW</span>
+                            </div>
                         </div>
                         <div className="project-info">
                             <div className="project-tags">

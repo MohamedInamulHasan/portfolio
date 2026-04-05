@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { FiFacebook, FiTwitter, FiDribbble, FiInstagram, FiArrowUp } from 'react-icons/fi';
+import { FiFacebook, FiTwitter, FiDribbble, FiInstagram } from 'react-icons/fi';
 import './Contact.css';
 
 const Contact = () => {
@@ -23,9 +23,6 @@ const Contact = () => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
 
   return (
     <section className="contact-section">
@@ -160,10 +157,6 @@ const Contact = () => {
                   <a href="#" className="social-circle-link"><FiInstagram /></a>
                 </div>
               </div>
-              
-              <button className="scroll-top-btn" onClick={scrollToTop}>
-                <FiArrowUp />
-              </button>
             </div>
           </motion.div>
 

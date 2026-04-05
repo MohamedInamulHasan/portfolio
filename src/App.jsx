@@ -1,4 +1,5 @@
 import React from 'react';
+import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
@@ -10,27 +11,28 @@ import Marquee from './components/Marquee';
 import Education from './components/Education';
 import Testimonials from './components/Testimonials';
 import Contact from './components/Contact';
-import ThemeToggle from './components/ThemeToggle';
+import ScrollToTop from './components/ScrollToTop';
 import './index.css';
 
 function App() {
   return (
     <div className="App">
-      <ThemeToggle />
-      <Hero />
-      <About />
-      <Skills />
-      <Services />
+      <Navbar />
+      <div id="home"><Hero /></div>
+      <div id="about"><About /></div>
+      <div id="skills"><Skills /></div>
+      <div id="services"><Services /></div>
       <RecentWork />
-      <Reels />
-      <Projects />
+      <div id="reels"><Reels /></div>
+      <div id="projects"><Projects /></div>
       <Marquee />
       <Education />
       <Testimonials />
-      <Contact />
+      <div id="contact"><Contact /></div>
       <footer className="footer-strip">
         © 2026 Hasan. Designed & Developed with ❤️
       </footer>
+      <ScrollToTop />
     </div>
   );
 }

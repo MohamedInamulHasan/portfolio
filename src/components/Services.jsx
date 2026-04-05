@@ -45,7 +45,7 @@ const Services = () => {
                         visible: {
                             opacity: 1,
                             transition: {
-                                staggerChildren: 0.25
+                                staggerChildren: 0.15
                             }
                         }
                     }}
@@ -55,8 +55,8 @@ const Services = () => {
                             key={service.id}
                             className={`service-card offset-${service.offset}`}
                             variants={{
-                                hidden: { opacity: 0, x: -100 },
-                                visible: { opacity: 1, x: 0, transition: { duration: 0.7, ease: "easeOut" } }
+                                hidden: { opacity: 0, x: -60 },
+                                visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] } }
                             }}
                         >
                             <div className="service-image-wrapper shine-effect">

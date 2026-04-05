@@ -80,62 +80,49 @@
   z-index: 3;
 }
 
-.corner-frame-wrapper {
-  position: absolute;
-  width: 220px;
-  height: 220px;
+.profile-animation-container {
+  position: relative;
+  width: 180px;
+  height: 180px;
   display: flex;
   align-items: center;
   justify-content: center;
+  border-radius: 50%;
+  padding: 3px;
+  background: transparent;
+  overflow: hidden;
   z-index: 2;
-  animation: bracket-pulse 4s ease-in-out infinite;
 }
 
-.corner-bracket {
+.profile-animation-container::before {
+  content: '';
   position: absolute;
-  width: 30px;
-  height: 30px;
-  border: 1px solid #10b981; /* your theme's red */
-  opacity: 0.6;
+  width: 150%;
+  height: 150%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0%,
+    var(--accent-purple) 25%,
+    transparent 50%,
+    var(--accent-purple) 75%,
+    transparent 100%
+  );
+  animation: spin 4s linear infinite;
+  z-index: -1;
 }
 
-.top-left {
-  top: 0;
-  left: 0;
-  border-right: none;
-  border-bottom: none;
+.profile-animation-container::after {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  background: var(--bg-primary);
+  border-radius: 50%;
+  z-index: 1;
 }
 
-.top-right {
-  top: 0;
-  right: 0;
-  border-left: none;
-  border-bottom: none;
-}
-
-.bottom-left {
-  bottom: 0;
-  left: 0;
-  border-right: none;
-  border-top: none;
-}
-
-.bottom-right {
-  bottom: 0;
-  right: 0;
-  border-left: none;
-  border-top: none;
-}
-
-@keyframes bracket-pulse {
-  0%, 100% {
-    transform: scale(1);
-    opacity: 0.6;
-  }
-  50% {
-    transform: scale(1.05);
-    opacity: 1;
-  }
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
 .client-image-wrapper img {
@@ -240,6 +227,13 @@
 }
 
 @media (max-width: 768px) {
+  .testimonials-section {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+  .testimonials-header {
+    margin-bottom: 2.5rem;
+  }
   .testimonials-title, .concentrate-line {
     font-size: 1.8rem;
   }
@@ -258,14 +252,14 @@
     height: 100px;
   }
 
-  .corner-frame-wrapper {
-    width: 140px;
-    height: 140px;
+  .profile-animation-container {
+    width: 120px;
+    height: 120px;
   }
 
   .slider-nav {
     position: static;
-    margin-top: 3rem;
+    margin-top: 2rem;
     pointer-events: auto;
     justify-content: center;
     gap: 2rem;

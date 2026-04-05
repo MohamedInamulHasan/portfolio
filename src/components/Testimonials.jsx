@@ -183,16 +183,10 @@ const Testimonials = () => {
             className="testimonial-card"
           >
             <div className="testimonial-avatar-container">
-              {/* Modern Corner Viewport Frame */}
-              <div className="corner-frame-wrapper">
-                <div className="corner-bracket top-left"></div>
-                <div className="corner-bracket top-right"></div>
-                <div className="corner-bracket bottom-left"></div>
-                <div className="corner-bracket bottom-right"></div>
-              </div>
-              
-              <div className="client-image-wrapper shine-effect">
-                <img src={testimonials[index].image} alt={testimonials[index].name} />
+              <div className="profile-animation-container">
+                <div className="client-image-wrapper shine-effect">
+                  <img src={testimonials[index].image} alt={testimonials[index].name} />
+                </div>
               </div>
             </div>
             <p className="testimonial-quote">

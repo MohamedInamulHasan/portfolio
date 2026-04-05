@@ -101,6 +101,11 @@
     overflow: hidden; /* Mask the Vimeo controls */
 }
 
+/* Empty placeholder for non-loaded end cards */
+.reel-placeholder {
+    background: #111;
+}
+
 .vimeo-player-container {
     width: 100%;
     height: 100%;
@@ -284,12 +289,13 @@
     margin: 0.5rem 0 0 0;
 }
 
-/* Controls */
-.reels-controls {
+.reels-navigation {
     display: flex;
-    align-items: center;
-    gap: 3rem;
-    margin-top: 5rem;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 3rem;
+    width: 100%;
+    position: relative;
     z-index: 200;
 }
 
@@ -297,7 +303,7 @@
     background: var(--pill-bg);
     border: 1px solid var(--border-color);
     color: var(--text-primary);
-    width: 65px; /* Slightly larger for side presence */
+    width: 65px;
     height: 65px;
     border-radius: 50%;
     display: flex;
@@ -305,25 +311,19 @@
     align-items: center;
     cursor: pointer;
     transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.08); /* Stronger shadow for side buttons */
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    z-index: 200;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
 }
 
-.prev-btn {
-    left: 2rem;
-}
-
-.next-btn {
-    right: 2rem;
+/* Remove specific desktop absolute positioning since they are now in a container */
+.prev-btn, .next-btn {
+    position: static;
+    transform: none;
 }
 
 .control-btn:hover {
     background: var(--accent-purple);
     color: white;
-    transform: translateY(-50%) scale(1.15);
+    transform: scale(1.15);
     box-shadow: 0 15px 40px rgba(139, 92, 246, 0.3);
 }
 
@@ -375,15 +375,21 @@
         width: 280px;
     }
     
-    .reel-prev, .reel-next {
+    .reel-prev1, .reel-next1, .reel-prev2, .reel-next2 {
         display: none; /* Only show active card on mobile */
     }
     
     .reels-stack {
-        height: 550px;
+        height: 500px; /* Slightly reduced for better flow */
     }
     
-    .reels-controls {
-        gap: 2rem;
+    .reels-navigation {
+        margin-top: 1.5rem;
+        gap: 1.5rem;
+    }
+
+    .control-btn {
+        width: 55px;
+        height: 55px;
     }
 }

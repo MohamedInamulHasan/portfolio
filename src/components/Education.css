@@ -99,11 +99,18 @@
 
 /* Responsiveness */
 @media (max-width: 768px) {
+  .education-section {
+    padding-top: 3rem;
+    padding-bottom: 4rem;
+  }
   .education-header {
-    margin-bottom: 3rem;
+    margin-bottom: 2.5rem;
   }
   .education-title {
     font-size: 2rem;
+  }
+  .education-list {
+    gap: 1.5rem;
   }
   .education-item {
     grid-template-columns: 1fr;

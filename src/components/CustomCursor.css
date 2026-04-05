@@ -30,3 +30,13 @@
 }
 
 /* mix-blend-mode handles inversion automatically */
+
+.custom-cursor.preview-mode {
+  width: 60px !important;
+  height: 60px !important;
+  background-color: transparent !important;
+  border: 2px solid var(--accent-purple) !important;
+  mix-blend-mode: normal !important;
+  border-radius: 50% !important;
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.2);
+}
