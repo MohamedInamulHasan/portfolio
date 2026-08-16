@@ -2,9 +2,9 @@ import React from 'react';
 import './Marquee.css';
 
 const items = [
-    'Research', '*', 'Mobile & Web App', '*', 'UI/UX Design', '*', 'Project Research', '*', 'Interaction Design', '*',
-    'Research', '*', 'Mobile & Web App', '*', 'UI/UX Design', '*', 'Project Research', '*', 'Interaction Design', '*',
-    'Research', '*', 'Mobile & Web App', '*', 'UI/UX Design', '*', 'Project Research', '*', 'Interaction Design', '*',
+    'Web Development', '*', 'AI Tools & Antigravity', '*', 'Video Editing', '*', 'HTML & CSS', '*', 'JavaScript', '*',
+    'Web Development', '*', 'AI Tools & Antigravity', '*', 'Video Editing', '*', 'HTML & CSS', '*', 'JavaScript', '*',
+    'Web Development', '*', 'AI Tools & Antigravity', '*', 'Video Editing', '*', 'HTML & CSS', '*', 'JavaScript', '*',
 ];
 
 const MarqueeTrack = ({ reverse }) => (

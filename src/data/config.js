@@ -26,14 +26,14 @@ export const personalInfo = {
     name: 'HASAN',
     roleSequence: ['DEVELOPER', 2000, 'HASAN', 2000, 'EDITOR', 2000], // For the TypeAnimation in Hero
     availability: 'Available for a new project for you.',
-    bio: "Hi, I’m Hasan. I have 2 years of experience in video editing and web development, creating engaging content and building responsive, user-friendly websites.",
+    bio: "Hi, I’m Hasan. I build responsive websites using HTML, CSS, JavaScript, and modern AI tools like Antigravity, alongside creating engaging video content.",
     aboutRole: 'Video Editor &\nContent Creator',
-    aboutLocation: 'UI/UX Designer &\nWeb Developer',
+    aboutLocation: 'AI & Web\nDeveloper',
     aboutDescription1: 'From concept to completion, these projects showcase my expertise in video editing and content creation, delivering engaging visuals and creative storytelling that capture attention and drive results.',
-    aboutDescription2: 'With a knack for transforming ideas into visually compelling interfaces, I specialize in UI/UX design and web development, creating intuitive, user-centered digital experiences that are both functional and engaging.',
+    aboutDescription2: 'Equipped with web skills in HTML, CSS, and JavaScript, I leverage cutting-edge AI coding tools like Antigravity to build clean, responsive, and functional web applications efficiently.',
     characterImage: characterImage,
     badge1: 'Video Editor',
-    badge2: 'Web Designer',
+    badge2: 'AI Developer',
 };
 
 export const stats = {
@@ -60,7 +60,7 @@ export const projectsData = [
     {
         id: 3,
         title: 'ILY Mart – Order History',
-        tags: ['DESIGN', 'UX RESEARCH'],
+        tags: ['DESIGN', 'DEVELOPMENT'],
         image: ilyOrders,
         tall: true,
     },
@@ -119,36 +119,36 @@ export const testimonials = [
         name: "Sarah Johnson",
         role: "Marketing Director",
         image: profile2Img,
-        quote: "Hasan is an incredible designer who truly understands the brand's vision. The attention to detail and creative execution exceeded all our expectations."
+        quote: "Hasan is an incredible creator who truly understands the project vision. The attention to detail and AI-driven execution exceeded all our expectations."
     },
     {
         id: 3,
         name: "David Chen",
         role: "Tech Lead",
         image: profile3Img,
-        quote: "The development work was clean, efficient, and perfectly optimized. Communication was seamless throughout the entire project lifecycle."
+        quote: "The web development work was clean, efficient, and well-structured. Communication was seamless throughout the entire project."
     }
 ];
 
 // Education/Skills Data for Education.jsx
 export const educationData = [
     {
-        year: '2024 - 2025',
-        degree: 'Master of UI/UX & Product Design',
-        institution: 'Design Institute of America',
-        description: 'Specialized in advanced prototyping, user psychology, and design systems for complex web applications.'
+        year: '2024 - Present',
+        degree: 'AI-Assisted Web Development',
+        institution: 'Antigravity & AI Tools',
+        description: 'Building modern, high-performance web applications leveraging advanced AI coding tools like Antigravity, ChatGPT, and Vercel.'
     },
     {
-        year: '2021 - 2024',
-        degree: 'Bachelor of Computer Science',
-        institution: 'University of Engineering',
-        description: 'Focused on full-stack development, software architecture, and interactive interface design.'
+        year: '2023 - 2024',
+        degree: 'Frontend Web Fundamentals',
+        institution: 'Self-Taught / Web Development',
+        description: 'Focused on core web technologies including HTML5, CSS3, JavaScript, and responsive layout architecture.'
     },
     {
-        year: '2019 - 2021',
-        degree: 'Diploma in Visual Arts',
-        institution: 'Creative Arts Academy',
-        description: 'Learned the fundamentals of color theory, typography, and visual composition.'
+        year: '2022 - 2023',
+        degree: 'Video Editing & Content Creation',
+        institution: 'Creative Media',
+        description: 'Mastered video production, timeline editing, visual storytelling, and thumbnail design.'
     }
 ];
 
