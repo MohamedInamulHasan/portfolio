@@ -5,7 +5,7 @@ import { FaWordpress, FaHtml5, FaCss3Alt, FaFigma } from 'react-icons/fa';
 import characterImage from '../assets/hasan.jpg';
 
 import ilyPoster from '../assets/ily-poster.png';
-import quizApp from '../assets/quiz-app.png';
+import quizPoster from '../assets/quiz-poster.png';
 
 import frontendImg from '../assets/svc_video.png';
 import uxResearchImg from '../assets/svc_poster.png';
@@ -53,7 +53,7 @@ export const projectsData = [
         id: 2,
         title: 'Daily Quiz & Knowledge App',
         tags: ['QUIZ APP', 'WEB APP', 'DEVELOPMENT'],
-        image: quizApp,
+        image: quizPoster,
         tall: false,
     },
 ];
