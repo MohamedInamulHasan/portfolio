@@ -27,15 +27,15 @@
   width: 100%;
   overflow: hidden;
   border-radius: 12px;
-  background: #111;
+  background: #0f1425;
   position: relative;
 }
 
 .project-image-wrapper img {
   width: 100%;
   height: 420px;
-  object-fit: cover;
-  object-position: top;
+  object-fit: contain;
+  object-position: center;
   display: block;
   transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
