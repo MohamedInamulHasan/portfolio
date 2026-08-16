@@ -4,9 +4,7 @@ import { FaWordpress, FaHtml5, FaCss3Alt, FaFigma } from 'react-icons/fa';
 // -- ASSET IMPORTS --
 import characterImage from '../assets/hasan.jpg';
 
-import ilyStore from '../assets/ily-store.jpg';
-import ilyHome from '../assets/ily-home.jpg';
-import ilyOrders from '../assets/ily-orders.jpg';
+import ilyPoster from '../assets/ily-poster.png';
 
 import frontendImg from '../assets/svc_video.png';
 import uxResearchImg from '../assets/svc_poster.png';
@@ -45,30 +43,16 @@ export const stats = {
 export const projectsData = [
     {
         id: 1,
-        title: 'ILY Mart – Store Page',
-        tags: ['DESIGN', 'DEVELOPMENT'],
-        image: ilyStore,
-        tall: false,
+        title: 'ILY Mart – Mobile Grocery App Showcase',
+        tags: ['MOBILE APP', 'DEVELOPMENT', 'AI TOOLS'],
+        image: ilyPoster,
+        tall: true,
     },
     {
         id: 2,
-        title: 'ILY Mart – Home Screen',
-        tags: ['DESIGN', 'DEVELOPMENT'],
-        image: ilyHome,
-        tall: true,
-    },
-    {
-        id: 3,
-        title: 'ILY Mart – Order History',
-        tags: ['DESIGN', 'DEVELOPMENT'],
-        image: ilyOrders,
-        tall: true,
-    },
-    {
-        id: 4,
-        title: 'ILY Mart – Full App',
-        tags: ['MOBILE APP', 'DEVELOPMENT'],
-        image: ilyStore,
+        title: 'Featured Project – (Coming Soon)',
+        tags: ['UPCOMING', 'DEVELOPMENT'],
+        image: ilyPoster,
         tall: false,
     },
 ];
