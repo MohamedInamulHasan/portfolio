@@ -47,6 +47,7 @@ export const projectsData = [
         title: 'ILY Mart – Mobile Grocery App Showcase',
         tags: ['MOBILE APP', 'DEVELOPMENT', 'AI TOOLS'],
         image: ilyPoster,
+        link: 'https://play.google.com/store/apps/details?id=com.ilayangudimart.app',
         tall: true,
     },
     {
@@ -54,6 +55,7 @@ export const projectsData = [
         title: 'Daily Quiz & Knowledge App',
         tags: ['QUIZ APP', 'WEB APP', 'DEVELOPMENT'],
         image: quizPoster,
+        link: '#',
         tall: false,
     },
 ];
@@ -118,19 +120,19 @@ export const testimonials = [
 // Education/Skills Data for Education.jsx
 export const educationData = [
     {
-        year: '2024 - Present',
+        year: '2025 - Present',
         degree: 'AI-Assisted Web Development',
         institution: 'Antigravity & AI Tools',
         description: 'Building modern, high-performance web applications leveraging advanced AI coding tools like Antigravity, ChatGPT, and Vercel.'
     },
     {
-        year: '2023 - 2024',
+        year: '2025 - Present',
         degree: 'Frontend Web Fundamentals',
         institution: 'Self-Taught / Web Development',
         description: 'Focused on core web technologies including HTML5, CSS3, JavaScript, and responsive layout architecture.'
     },
     {
-        year: '2022 - 2023',
+        year: '2025 - Present',
         degree: 'Video Editing & Content Creation',
         institution: 'Creative Media',
         description: 'Mastered video production, timeline editing, visual storytelling, and thumbnail design.'

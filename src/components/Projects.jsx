@@ -4,6 +4,12 @@ import './Projects.css';
 import { projectsData } from '../data/config';
 
 const Projects = () => {
+    const handleCardClick = (link) => {
+        if (link && link !== '#') {
+            window.open(link, '_blank', 'noopener,noreferrer');
+        }
+    };
+
     return (
         <section className="projects-section container" id="projects">
             <div className="projects-masonry">
@@ -11,6 +17,8 @@ const Projects = () => {
                     <motion.div
                         key={project.id}
                         className="project-card"
+                        onClick={() => handleCardClick(project.link)}
+                        style={{ cursor: project.link && project.link !== '#' ? 'pointer' : 'default' }}
                         initial={{ opacity: 0, scale: 1.4 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         viewport={{ once: true, margin: '-50px' }}
