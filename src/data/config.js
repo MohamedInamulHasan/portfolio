@@ -86,8 +86,8 @@ export const reelsData = [
 
 // Services Data for Services.jsx
 export const servicesData = [
-    { id: 1, title: 'Poster/Thumbnail Design', image: frontendImg, offset: 'down' },
-    { id: 2, title: 'Video Editing', image: uxResearchImg, offset: 'up' },
+    { id: 1, title: 'Poster/Thumbnail Design', image: uxResearchImg, offset: 'down' },
+    { id: 2, title: 'Video Editing', image: frontendImg, offset: 'up' },
     { id: 3, title: 'Portfolio Websites', image: developmentImg, offset: 'down' },
     { id: 4, title: 'Business Websites', image: marketingImg, offset: 'up' },
 ];
@@ -96,10 +96,10 @@ export const servicesData = [
 export const testimonials = [
     {
         id: 1,
-        name: "Michel William",
+        name: "William Smith",
         role: "Global Client",
         image: profileImg,
-        quote: "Michel William was fantastic with being responsive, professional, knowledgeable, and skilled. He was able to grasp the concept that was intended and helped me decide on clean and beautiful presentation guy."
+        quote: "Hasan was fantastic with being responsive, professional, knowledgeable, and skilled. He was able to grasp the concept that was intended and helped me deliver a clean and beautiful design."
     },
     {
         id: 2,
