@@ -65,7 +65,7 @@ const About = () => {
                                     <path id="circlePath" fill="none" d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0"></path>
                                     <text>
                                         <textPath href="#circlePath" fill="white" fontSize="9.5" fontWeight="600" letterSpacing="1px" startOffset="0%">
-                                            AMPLIFY YOUR IMPACT • ELEVATE YOUR IMPACT • 
+                                            BUILDING THE FUTURE • CREATING WITH AI • 
                                         </textPath>
                                     </text>
                                 </svg>

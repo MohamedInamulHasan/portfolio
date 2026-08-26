@@ -37,7 +37,7 @@ export const personalInfo = {
 
 export const stats = {
     projectsDone: 100,
-    globalClients: 100,
+    globalClients: 20,
 };
 
 // Projects Data for Projects.jsx & RecentWork.jsx

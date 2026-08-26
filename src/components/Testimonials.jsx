@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence, useInView } from 'framer-motion';
-import { FiArrowLeft, FiArrowRight } from 'react-icons/fi';
+import { FiArrowLeft, FiArrowRight, FiUser } from 'react-icons/fi';
 import './Testimonials.css';
 import { testimonials, stats } from '../data/config';
 
@@ -184,8 +184,8 @@ const Testimonials = () => {
           >
             <div className="testimonial-avatar-container">
               <div className="profile-animation-container">
-                <div className="client-image-wrapper shine-effect">
-                  <img src={testimonials[index].image} alt={testimonials[index].name} />
+                <div className="client-image-wrapper shine-effect client-avatar-placeholder">
+                  <FiUser size={64} style={{ color: 'var(--accent-purple)' }} />
                 </div>
               </div>
             </div>

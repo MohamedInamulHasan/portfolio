@@ -80,6 +80,15 @@
   z-index: 3;
 }
 
+.client-avatar-placeholder {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: var(--card-bg) !important;
+  border: 2px solid var(--border-color) !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06) !important;
+}
+
 .profile-animation-container {
   position: relative;
   width: 180px;

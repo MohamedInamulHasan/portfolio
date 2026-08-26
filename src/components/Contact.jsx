@@ -70,9 +70,9 @@ const Contact = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              <a href="tel:+48000929065" className="detail-link">+48 000 929 065</a>
-              <a href="mailto:hellogeroz@gmail.com" className="detail-link">hellogeroz@gmail.com</a>
-              <span className="detail-link disable-hover">Warne Park Street, FL 33157, New York</span>
+              <a href="tel:+919500171980" className="detail-link">+91 9500171980</a>
+              <a href="mailto:mohamedinamulhasan0@gmail.com" className="detail-link">mohamedinamulhasan0@gmail.com</a>
+              <span className="detail-link disable-hover">Tamil Nadu, India</span>
             </motion.div>
           </div>
 
